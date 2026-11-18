@@ -4,7 +4,7 @@ Hi, I'm Nicole — a self-taught coder. I design and build my own website and a 
 
 ## My Website — nicolecodegirl.com
 
-![NicoleCodeGirl website](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/wiki-website-showcase.webp)
+![NicoleCodeGirl website](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/website-home-real.png)
 
 My personal website, hand-built with Vite and React and hosted on Cloudflare Pages. It has my blog, my gaming page, a catalog and showcase of my work, and links to everything I make — including the memory game.
 
@@ -13,7 +13,7 @@ My personal website, hand-built with Vite and React and hosted on Cloudflare Pag
 
 ## My Memory Game — memory-game.nicolecodegirl.com
 
-![Memory Game](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/wiki-memory-game-showcase.webp)
+![Memory Game](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/game-picker-real.png)
 
 A memory matching card game I built from scratch. It's a chill game — no accounts, no login, no timer pressure. You enter a name, pick a theme, and match the pairs. It has flip-to-zoom on cards, a completion badge, an email signup with double opt-in for game updates, a Recent Games page, and Cloudflare Web Analytics.
 
