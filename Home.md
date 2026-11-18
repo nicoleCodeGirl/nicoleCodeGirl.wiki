@@ -15,7 +15,7 @@ My personal website, hand-built with Vite and React and hosted on Cloudflare Pag
 
 ![Memory Game](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/game-picker-real.png)
 
-<video src="https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/memory-game-promo.mp4" controls width="100%" preload="metadata"></video>
+[![Watch the memory game promo video](images/promo-video-thumbnail.png)](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/memory-game-promo.mp4)
 
 A memory matching card game I built from scratch. It's a chill game — no accounts, no login, no timer pressure. You enter a name, pick a theme, and match the pairs. It has flip-to-zoom on cards, a completion badge, an email signup with double opt-in for game updates, a Recent Games page, and Cloudflare Web Analytics.
 
