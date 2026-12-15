@@ -4,7 +4,7 @@ Hi, I'm Nicole — a self-taught coder. I design and build my own website and a 
 
 ## My Website — nicolecodegirl.com
 
-![NicoleCodeGirl website](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/website-home-real.png)
+![NicoleCodeGirl website](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/website-home-real-2026.png)
 
 My personal website and shop, hand-built with Vite and React and hosted on Cloudflare Pages with Cloudflare Functions. It has my blog, my gaming page, a product catalog with digital downloads, a showcase of my work, custom order requests, a contact page, and custom social-share previews for every page.
 
@@ -13,7 +13,7 @@ My personal website and shop, hand-built with Vite and React and hosted on Cloud
 
 ## My Memory Game — memory-game.nicolecodegirl.com
 
-![Memory Game](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/game-picker-real.png)
+![Memory Game](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/game-picker-real-2026.png)
 
 [![Watch the memory game promo video](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/promo-video-thumbnail.png)](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/memory-game-promo.mp4)
 
