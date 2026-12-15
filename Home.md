@@ -6,10 +6,10 @@ Hi, I'm Nicole — a self-taught coder. I design and build my own website and a 
 
 ![NicoleCodeGirl website](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/website-home-real.png)
 
-My personal website, hand-built with Vite and React and hosted on Cloudflare Pages. It has my blog, my gaming page, a catalog and showcase of my work, and links to everything I make — including the memory game.
+My personal website and shop, hand-built with Vite and React and hosted on Cloudflare Pages with Cloudflare Functions. It has my blog, my gaming page, a product catalog with digital downloads, a showcase of my work, custom order requests, a contact page, and custom social-share previews for every page.
 
 - **Live site:** https://nicolecodegirl.com
-- **Built with:** Vite, React, Cloudflare Pages
+- **Built with:** Vite, React, Cloudflare Pages + Functions
 
 ## My Memory Game — memory-game.nicolecodegirl.com
 
@@ -17,10 +17,10 @@ My personal website, hand-built with Vite and React and hosted on Cloudflare Pag
 
 [![Watch the memory game promo video](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/promo-video-thumbnail.png)](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/memory-game-promo.mp4)
 
-A memory matching card game I built from scratch. It's a chill game — no accounts, no login, no timer pressure. You enter a name, pick a theme, and match the pairs. It has flip-to-zoom on cards, a completion badge, an email signup with double opt-in for game updates, a Recent Games page, and Cloudflare Web Analytics.
+A memory matching card game I built from scratch. It's a chill game — no accounts, no login, no timer pressure. You enter a name, pick a theme, and match the pairs. It has flip-to-zoom cards, a live leaderboard, a Recent Games page, achievement badges, Jack's House (a pet-care mini-game), and an email signup with double opt-in for game updates.
 
 - **Live game:** https://memory-game.nicolecodegirl.com
-- **Built with:** React + Vite (frontend), Node.js + Express (backend), MySQL on Railway, Cloudflare Pages (frontend hosting)
+- **Built with:** React + Vite (frontend), Node.js + Express (backend), MySQL on Railway
 
 ### Themes
 
@@ -35,9 +35,9 @@ A memory matching card game I built from scratch. It's a chill game — no accou
 ### How it's built (for developers)
 
 - **Frontend:** React + Vite. The game logic, card dealing, flip-to-zoom, and completion badge are client-side.
-- **Backend:** Node.js + Express. It serves the game and exposes the API: `/api/photos` (theme photo lists), `/api/scores`, and `/api/email` (double opt-in signup).
-- **Database:** MySQL on Railway. It stores game scores, badge records, and the theme photo lists.
-- **Email:** Double opt-in signup stored in Airtable. Confirm link, welcome email, and unsubscribe are handled by an Express API route.
+- **Backend:** Node.js + Express. It serves the game and exposes the API: `/api/leaderboard`, `/postScore`, `/api/photos` (theme photo lists), `/api/badge`, and `/api/game-updates` (double opt-in email signup with confirm and unsubscribe).
+- **Database:** MySQL on Railway. It stores game scores and badges.
+- **Email:** Double opt-in signup via `/api/game-updates`, with confirm and unsubscribe handled by the Express API.
 - **Analytics:** Cloudflare Web Analytics (beacon) on the game subdomain.
 - **Hosting:** Railway (Express + MySQL), fronted by Cloudflare.
 
