@@ -20,7 +20,7 @@ My personal website and shop, hand-built with Vite and React and hosted on Cloud
 A memory matching card game I built from scratch. It's a chill game — no accounts, no login, no timer pressure. You enter a name, pick a theme, and match the pairs. It has flip-to-zoom cards, a live leaderboard, a Recent Games page, achievement badges, Jack's House (a pet-care mini-game), and an email signup with double opt-in for game updates.
 
 - **Live game:** https://memory-game.nicolecodegirl.com
-- **Built with:** React + Vite (frontend), Node.js + Express (backend), MySQL on Railway
+- **Built with:** Built with: React + Vite (frontend), Cloudflare Pages + Functions (backend), D1 (SQLite) database. Originally built on Railway with Express and MySQL; I migrated it in December 2026, preserving all 323 leaderboard games and existing badge/email links.
 
 ### Themes
 
@@ -28,19 +28,19 @@ A memory matching card game I built from scratch. It's a chill game — no accou
 
 ![Jack & Jill's World](https://memory-game.nicolecodegirl.com/photos/previews/jack-jills-world-preview.png)
 
-**Zodiac Cats** — 13 pairs, one for each zodiac sign including Ophiuchus, the thirteenth sign. The art is by Sarah.
+**Zodiac Cats** — 13 pairs, one for each zodiac sign including Ophiuchus, the thirteenth sign.
 
 ![Zodiac Cats](https://memory-game.nicolecodegirl.com/photos/previews/zodiac-cats-preview.png)
 
 ### How it's built (for developers)
 
 - **Frontend:** React + Vite. The game logic, card dealing, flip-to-zoom, and completion badge are client-side.
-- **Backend:** Node.js + Express. It serves the game and exposes the API: `/api/leaderboard`, `/postScore`, `/api/photos` (theme photo lists), `/api/badge`, and `/api/game-updates` (double opt-in email signup with confirm and unsubscribe).
-- **Database:** MySQL on Railway. It stores game scores and badges.
-- **Email:** Double opt-in signup via `/api/game-updates`, with confirm and unsubscribe handled by the Express API.
+- **Backend:** Cloudflare Pages Functions. They expose the API: /api/leaderboard, /postScore, /api/photos (theme photo lists), /api/badge, and /api/game-updates (double opt-in email signup with confirm and unsubscribe).
+- **Database:** Cloudflare D1 (SQLite). It stores game scores and badges.
+- **Email:** Double opt-in signup via /api/game-updates, with confirm and unsubscribe handled by Pages Functions and Airtable.
 - **Analytics:** Cloudflare Web Analytics (beacon) on the game subdomain.
-- **Hosting:** Railway (Express + MySQL), fronted by Cloudflare.
+- **Hosting:** Cloudflare Pages, with the custom domain memory-game.nicolecodegirl.com.
 
 ## Tech Stack
 
-Vite, React, Node.js, Express, MySQL, Railway, Cloudflare, Airtable, JavaScript, HTML, CSS.
+Vite, React, Cloudflare Pages, Pages Functions, D1, SQLite, Airtable, JavaScript, HTML, CSS. Originally: Node.js, Express, MySQL, Railway.
